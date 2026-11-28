@@ -1,6 +1,6 @@
 # QA Automation Portfolio — Playwright + JavaScript
 
-![Playwright Tests](https://github.com/TU-USUARIO/qa-automation-portfolio/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/gabeverdugo21/qa-automation-portfolio/actions/workflows/playwright.yml/badge.svg)
 
 Portafolio de pruebas automatizadas sobre **dominios de negocio reales** (banca, e-commerce, viajes) usando sitios de práctica públicos, más un módulo de **generación de casos de prueba con IA**.
 
