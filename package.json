@@ -1,0 +1,18 @@
+{
+  "name": "qa-automation-portfolio",
+  "version": "1.0.0",
+  "description": "Portafolio de QA Automation con Playwright + JavaScript: banca, e-commerce, viajes e IA",
+  "scripts": {
+    "test": "playwright test",
+    "test:banca": "playwright test --project=banca",
+    "test:ecommerce": "playwright test --project=ecommerce",
+    "test:viajes": "playwright test --project=viajes",
+    "report": "playwright show-report"
+  },
+  "author": "Karen Gabriela Verdugo Figueroa",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "dotenv": "^16.4.5"
+  }
+}
